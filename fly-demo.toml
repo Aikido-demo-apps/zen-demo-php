@@ -9,7 +9,7 @@ console_command = 'php /var/www/html/artisan tinker'
 
 [build]
   [build.args]
-    PHP_VERSION = '8.6.0'
+    PHP_IMAGE = 'php:8.6.0-fpm-bookworm'
 
 [env]
   APP_ENV = 'production'

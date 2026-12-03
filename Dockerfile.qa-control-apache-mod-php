@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 
-ARG PHP_VERSION=8.4.28
-FROM php:${PHP_VERSION}-apache-bookworm
+ARG PHP_IMAGE=php:8.4.28-apache-bookworm
+FROM ${PHP_IMAGE}
 ENV DEBIAN_FRONTEND=noninteractive \
     COMPOSER_ALLOW_SUPERUSER=1 \
     COMPOSER_HOME=/composer \

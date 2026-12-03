@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 
-ARG PHP_VERSION=8.6.0
-FROM php:${PHP_VERSION}-fpm-bookworm
+ARG PHP_IMAGE=php:8.6.0-fpm-bookworm
+FROM ${PHP_IMAGE}
 LABEL fly_launch_runtime="laravel"
 
 ENV DEBIAN_FRONTEND=noninteractive \
